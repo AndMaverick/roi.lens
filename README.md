@@ -128,4 +128,24 @@ MIT licensed. Built by [AndMaverick LLC](https://www.andmaverick.com).
 
 **Related repositories:** [build.buy](https://github.com/AndMaverick/build.buy) compares building with buying on one timeline. [token.econ](https://github.com/AndMaverick/token.econ) models the unit economics of an AI product.
 
+<!-- connected-work:start -->
+## Connected work
+
+Part of **Money** in the AndMaverick body of work. Where AI spend goes, whether it pays back, and which model earns its cost.
+
+**Read:**
+
+- [The Meter Is Running. Nobody Built the Architecture to Stop It.](https://blog.andmaverick.com/the-meter-is-running-nobody-built-the-architecture-to-stop-it)
+
+**Next to this:**
+
+- [token.econ](https://github.com/AndMaverick/token.econ). Margin per user, and return per use case as a range with odds.
+- [build.buy](https://github.com/AndMaverick/build.buy). roi.lens sizes the return. build.buy tests the five-year choice against your cost of capital.
+- [ai-decision-workbench](https://github.com/AndMaverick/ai-decision-workbench). The workbench puts the decision on one page. roi.lens supplies the range behind the return.
+
+**The problem area behind it:** capital allocation. Built independently, with no employer or client material.
+
+[The whole map](https://github.com/AndMaverick/AndMaverick#how-it-connects)
+<!-- connected-work:end -->
+
 **If this is your problem.** If your AI spend is outrunning your results, that is an architecture problem, and it is solvable. I am happy to look at it with you. [Begin a conversation](https://calendly.com/andmaverick?utm_source=github&utm_medium=repo&utm_campaign=roi.lens).
